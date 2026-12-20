@@ -10,7 +10,7 @@ def test_sub():
 
 def test_mul():
   assert mul(4,5) == 20
-  assert mul(-2,3) == -10 
+  assert mul(-2,3) == -6 
 
 def test_div():
   assert div(10,2)==5
