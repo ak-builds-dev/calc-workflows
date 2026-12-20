@@ -1,3 +1,5 @@
+#checked with automated checks so that nobody has to remember to run tests by hanf and broken code doesn't sneak into main
+# "continuous integration" on every change in code it combines to the new code into the main project
 def add(a,b):
   return a+b
   
